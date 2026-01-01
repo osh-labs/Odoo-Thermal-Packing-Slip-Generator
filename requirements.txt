@@ -1,0 +1,18 @@
+# Project: Odoo Thermal Packing Slip Generator
+# Created by Chris Lee (OSH-labs)
+# License: GPL-3.0-or-later
+#
+# PDF Processing
+pdfplumber>=0.10.0
+
+# Image Generation
+Pillow>=10.0.0
+
+# Barcode Generation (optional - for order reference barcodes)
+python-barcode>=0.15.0
+
+# Data handling
+pandas>=2.0.0
+
+# File system monitoring
+watchdog>=3.0.0

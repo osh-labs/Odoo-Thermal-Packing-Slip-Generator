@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odoo-thermal-packing-slip-generator"
+version = "1.0.0"
+description = "Auto-generate and print packing slips from Odoo delivery slip PDFs"
+authors = [{name = "Chris Lee (OSH-labs)"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pdfplumber>=0.10.0",
+    "Pillow>=10.0.0",
+    "python-barcode>=0.15.0",
+    "pandas>=2.0.0",
+    "watchdog>=3.0.0",
+]
+
+license = { file = "LICENSE" }
+
+[project.scripts]
+packing-slip-watcher = "auto_packing_slip:main"

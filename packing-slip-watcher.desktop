@@ -1,0 +1,13 @@
+# Project: Odoo Thermal Packing Slip Generator
+# Created by Chris Lee (OSH-labs)
+# License: GPL-3.0-or-later
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Odoo Thermal Packing Slip Generator
+Comment=Auto-generate thermal packing slips from Odoo delivery slip PDFs
+Exec=$HOME/packing-slip-generator/venv/bin/python $HOME/packing-slip-generator/auto_packing_slip.py
+Icon=$HOME/packing-slip-generator/Logo.png
+Terminal=true
+Categories=Utility;Office;
+StartupNotify=false
